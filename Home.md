@@ -90,7 +90,7 @@ As a result I got next PagesObject files struture:
 See all pages here: https://github.com/karayur/design-patterns-web-test-automation/tree/main/pages
   
   
-## Page object pattern and mixins
+### Page object pattern and mixins
   
 [Login](https://pypi.org/account/login/) and [Register](https://pypi.org/account/register/) pages have similar elements and behabior (password field, show password checkbox, usename field)
   
@@ -102,7 +102,7 @@ Here example with mixin:
   
 https://github.com/karayur/design-patterns-web-test-automation/blob/main/pages/login_register.py
 
-## the same mixins and structual subtyping using Protocol 
+### The same mixins and structual subtyping using Protocol 
   
 https://mypy.readthedocs.io/en/latest/more_types.html#mixin-classes
 
