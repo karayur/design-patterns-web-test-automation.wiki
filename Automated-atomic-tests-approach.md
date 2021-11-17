@@ -4,9 +4,9 @@
 _An automated atomic test (AAT) is one that tests only a single feature or component. AAT have very few UI interactions and typically touch a maximum of two screens. The “typical” UI end-to-end tests break the AAT pattern._
 
 _AATs meet several requirements of good tests as specified by Kent Beck
-Isolated
-Composable
-Fast_
+ - Isolated
+ - Composable
+ - Fast_
 [Top 17 Automated Testing Best Practices (Supported By Data)](https://ultimateqa.com/automation-patterns-antipatterns#Best_Practice_Tests_Should_Be_Atomic) - Nikolay Advolodkin 
 
 To achieve it you may want to even test your UI components directly 
