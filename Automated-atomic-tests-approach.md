@@ -7,6 +7,7 @@ _AATs meet several requirements of good tests as specified by Kent Beck
  - Isolated
  - Composable
  - Fast_
+
 [Top 17 Automated Testing Best Practices (Supported By Data)](https://ultimateqa.com/automation-patterns-antipatterns#Best_Practice_Tests_Should_Be_Atomic) - Nikolay Advolodkin 
 
 To achieve it you may want to even test your UI components directly 
