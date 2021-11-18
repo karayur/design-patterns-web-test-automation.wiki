@@ -1,13 +1,13 @@
 ## Overview
-_Page objects are a classic example of encapsulation - they hide the details of the UI structure and widgetry from other components (the tests). _
+_Page objects are a classic example of encapsulation - they hide the details of the UI structure and widgetry from other components (the tests)._
 [PageObject](https://martinfowler.com/bliki/PageObject.html) - Martin Fowler
 
-_- The public methods represent the services that the page offers
-- Try not to expose the internals of the page
-- Generally don't make assertions
-- Methods return other PageObjects
-- Need not represent an entire page
-- Different results for the same action are modelled as different methods_
+_- The public methods represent the services that the page offers_
+_- Try not to expose the internals of the page_
+_- Generally don't make assertions_
+_- Methods return other PageObjects_
+_- Need not represent an entire page_
+_- Different results for the same action are modelled as different methods_
 Page Objects recommendations summary from https://github.com/SeleniumHQ/selenium/wiki/PageObjects
 
 From the other hand ...
