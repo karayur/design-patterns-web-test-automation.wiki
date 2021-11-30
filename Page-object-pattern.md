@@ -20,11 +20,11 @@ So choose your own approach
 
 Just for example I chose several Page Objects (you better think about them as panel objects or components) from pypi.org and group them in four groups
 - Navigation - everything related to header and footer panels on almost every page 
-- Project - related to progect description and navigation (e.g. https://pypi.org/project/selenium/).
+- Project - related to project description and navigation (e.g. https://pypi.org/project/selenium/).
 - Search - everything related to search
-- Login & Register - quite similar staf put at one file 
+- Login & Register - are quite similar staff put at one file 
 
-As a result I got next PagesObject files struture:
+As a result I got next PageObject files structure:
   
 ![unnamed (2)](https://user-images.githubusercontent.com/1383933/142002660-3f45b192-809d-4a74-8936-96781cfb2d2f.png)
 
@@ -43,9 +43,9 @@ Here example with mixin:
   
 https://github.com/karayur/design-patterns-web-test-automation/blob/main/pages/login_register.py
 
-### The same mixins and structual subtyping using Protocol 
+### The same mixins and structural subtyping using Protocol 
   
 https://mypy.readthedocs.io/en/latest/more_types.html#mixin-classes
 
-See eaxample (WIP)
+See example (WIP)
 https://github.com/karayur/design-patterns-web-test-automation/blob/main/pages/user_password_show_mixin.py  
