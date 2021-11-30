@@ -19,8 +19,8 @@ _Unlike end-to-end tests, tests for individual UI components don’t require a b
 
 Consider testing project search functionality in https://pypi.org  (lets assume that creating unit or/and integration tests is much costly for whatever reasons).
 
-Traditional E2E test may looks like
-Open https://pypi.org
+Traditional E2E test may looks like:
+- Open https://pypi.org
 - Search for “Selenium”
 - Assert it is the first project in the list on search result page
 - Click on it
@@ -35,7 +35,7 @@ Following AAT approach we need to create three tests at least:
   - Open https://pypi.org/search/?q=selenium, 
   - Assert Selenium is the first project in the search result
   - Assert proper href to selenium project is exist (i.e. https://pypi.org/project/selenium/)
-    - Any <a> tag in HTML is clickable you don’t need to test it by real clicking
+    - _Any <a> tag in HTML is clickable you don’t need to test it by real clicking_
 - Ensure project url opens  appropriate project details
   - Open https://pypi.org/project/selenium/
   - Assert “Selenium” project header exists 
